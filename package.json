@@ -1,0 +1,27 @@
+{
+  "name": "ai-virtual-mouse-using-hand-gestures",
+  "version": "1.0.0",
+  "description": "A high-performance, gesture-driven virtual mouse interface powered by MediaPipe and Electron.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "virtual-mouse",
+    "gesture-control",
+    "mediapipe",
+    "electron",
+    "automation"
+  ],
+  "author": "AURA Labs",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^41.3.0",
+    "electron-rebuild": "^3.2.9"
+  },
+  "dependencies": {
+    "@nut-tree-fork/libnut": "^4.2.6",
+    "@nut-tree-fork/nut-js": "^4.2.6"
+  }
+}
